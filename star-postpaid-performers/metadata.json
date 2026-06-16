@@ -1,0 +1,6 @@
+{
+  "name": "Star Postpaid Performers",
+  "description": "Performance tracking dashboard for Softlogic International PVT LTD postpaid sales competition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
